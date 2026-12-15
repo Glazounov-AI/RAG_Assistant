@@ -1,6 +1,7 @@
 """Profile-scoped structured catalog; JSON header is the source of truth."""
 import json
 import sqlite3
+from schema_f8 import migrate
 from contextlib import closing
 from pathlib import Path
 
@@ -74,7 +75,7 @@ class ObjectRegistry:
         self.path = Path(path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with closing(sqlite3.connect(self.path)) as db, db:
-            db.execute("CREATE TABLE IF NOT EXISTS objects (mode TEXT, id TEXT, payload TEXT, source TEXT, PRIMARY KEY(mode,id))")
+            migrate(db, ["CREATE TABLE IF NOT EXISTS objects (mode TEXT, id TEXT, payload TEXT, source TEXT, PRIMARY KEY(mode,id))"])
 
     def sync(self, mode, directory, catalog):
         rows = read_objects(directory, catalog)

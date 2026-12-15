@@ -31,21 +31,10 @@ class RAGCache:
     
     def _init_db(self):
         """Создание таблицы кеша, если она не существует."""
-        conn = sqlite3.connect(self.db_path)
-        cursor = conn.cursor()
-        
-        cursor.execute("""
-            CREATE TABLE IF NOT EXISTS cache (
-                query_hash TEXT PRIMARY KEY,
-                query TEXT NOT NULL,
-                answer TEXT NOT NULL,
-                context TEXT,
-                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-            )
-        """)
-        
-        conn.commit()
-        conn.close()
+        from schema_f8 import migrate
+        from contextlib import closing
+        with closing(sqlite3.connect(self.db_path)) as conn:
+            migrate(conn, ['\n            CREATE TABLE IF NOT EXISTS cache (\n                query_hash TEXT PRIMARY KEY,\n                query TEXT NOT NULL,\n                answer TEXT NOT NULL,\n                context TEXT,\n                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP\n            )\n        '], ())
     
     def _get_query_hash(
         self,
