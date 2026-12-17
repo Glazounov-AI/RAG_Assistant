@@ -1,6 +1,6 @@
 ## Проверенные поставки
 
-- RAG: commit `7a7d2605075a1d86eb0b70344c86fda79c7c3e32`, [CI 46874111320](https://github.com/Glazounov-AI/RAG_Assistant/actions/runs/46874111320), 117 тестов.
+- RAG: commit `7a7d2605075a1d86eb0b70344c86fda79c7c3e32`, [CI 46874111320](https://github.com/Glazounov-AI/rag-assistant/actions/runs/46874111320), 117 тестов.
 - `ghcr.io/glazounov-ai/rag-assistant@sha256:7dd6a7be56fde6baf94634e8223717c0031344f5eebb8287766729d334c966dd`
 - SD: commit `c454217dd8ad70772d7f88eaebafb41bb283c27f`, [CI 46914582126](https://github.com/Glazounov-AI/ai-it-service-desk/actions/runs/46914582126), 255 тестов, 1 известное предупреждение, CI 5.95 с, локально 21.10 с.
 - `ghcr.io/glazounov-ai/ai-it-service-desk@sha256:bbef9b5355d9194034587debb9eef818d14d400ed2d7566ff9a744fc82f6daca`

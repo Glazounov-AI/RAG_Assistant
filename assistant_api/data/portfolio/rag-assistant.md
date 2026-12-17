@@ -22,7 +22,7 @@
 
 **Тип проекта:** AI-ассистент, RAG, поиск по документам, HTTP API
 **Статус:** действующая демонстрационная API-версия; расширение для сайта-портфолио находится в разработке
-**Репозиторий:** https://github.com/Glazounov-AI/RAG_Assistant
+**Репозиторий:** https://github.com/Glazounov-AI/rag-assistant
 **Демонстрационный API:** https://ragassistant-production-6923.up.railway.app/docs
 
 ## Назначение
@@ -130,5 +130,5 @@ RAG Assistant — система, которая отвечает на вопр�
 
 ## Ссылки
 
-- GitHub: https://github.com/Glazounov-AI/RAG_Assistant
+- GitHub: https://github.com/Glazounov-AI/rag-assistant
 - Демонстрационный API: https://ragassistant-production-6923.up.railway.app/docs

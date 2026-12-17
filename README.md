@@ -4,7 +4,7 @@
 
 Проект объединяет собственный RAG-пайплайн, синхронизацию документов с контролем ревизий, версионное кеширование, журналирование, контроль доступа и HTTP API. Сервис готовится к размещению на VPS и предназначен для работы как backend AI-консультанта сайта [Glazounov AI Lab](https://glazounov-ai.ru/).
 
-[**Исходный код**](https://github.com/Glazounov-AI/RAG_Assistant)
+[**Исходный код**](https://github.com/Glazounov-AI/rag-assistant)
 
 > **Статус документа:** описание реализации `assistant_api` в ветке `main` и ранее выполненных эксплуатационных проверок. Текущую конфигурацию развёрнутого сервиса следует отличать от возможностей исходного кода.
 
@@ -315,7 +315,7 @@ db/
 Из каталога для проектов:
 
 ```powershell
-git clone https://github.com/Glazounov-AI/RAG_Assistant.git
+git clone https://github.com/Glazounov-AI/rag-assistant.git
 cd RAG_Assistant
 
 py -3.14 -m venv venv_py314
@@ -482,7 +482,7 @@ RAG_Assistant/
 
 **RAG Assistant** — самостоятельный RAG backend с документно-ориентированной базой знаний, контролем жизненного цикла индекса, кешированием, HTTP API и подтверждённым сценарием постоянного хранения на Railway.
 
-[GitHub](https://github.com/Glazounov-AI/RAG_Assistant) · [Glazounov AI Lab](https://glazounov-ai.ru/)
+[GitHub](https://github.com/Glazounov-AI/rag-assistant) · [Glazounov AI Lab](https://glazounov-ai.ru/)
 
 ## F6A-P2.1 — независимое развёртывание / independent deployment
 
